@@ -1,16 +1,13 @@
-## Hi there 👋
+# Murad Adnan Khayoon
 
-<!--
-**MURAD135/MURAD135** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Windows apps and web tools in Arabic and English. My projects range from native desktop animation to interactive maps.
 
-Here are some ideas to get you started:
+<p dir="rtl" lang="ar">أنا مراد عدنان خيون. أطوّر تطبيقات ويندوز وأدوات ويب بالعربية والإنجليزية، من تحريك الشخصيات على سطح المكتب إلى الخرائط التفاعلية.</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+- **[Diskavero](https://github.com/MURAD135/Diskavero)** — I built an interactive treemap in C# and WPF that shows which folders use the most space. [Explore the demo](https://murad135.github.io/Diskavero/en.html)
+- **[TinyPaws](https://github.com/MURAD135/TinyPaws)** — I used C++ and Win32 to animate five desktop pets that can jump between window edges.
+- **[Weather Intelligence](https://github.com/MURAD135/weather-intelligence)** — I built a bilingual map for comparing two locations across 36 hours of archived forecasts. [Open the atlas](https://murad135.github.io/weather-intelligence/)
+- **[AgeBloom](https://github.com/MURAD135/AgeBloom)** — I built a 17-language age calculator and tested leap-day birthdays and short months with Playwright. [Try the calculator](https://murad135.github.io/AgeBloom/)
+- **[Sunset Rush](https://github.com/MURAD135/sunset-rush)** — I developed a 3D racing game in Three.js with keyboard, touch and gamepad controls.

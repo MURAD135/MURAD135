@@ -1,8 +1,8 @@
 # Murad Adnan Khayoon
 
-I build Windows apps and web tools in Arabic and English. My projects range from native desktop animation to interactive maps.
+I develop software, cross-platform applications, and AI-powered tools, with a focus on performance, usability, and thoughtful design. I also contribute to open-source communities through technical research, testing, and collaborative problem-solving.
 
-<p dir="rtl" lang="ar">أنا مراد عدنان خيون. أطوّر تطبيقات ويندوز وأدوات ويب بالعربية والإنجليزية، من تحريك الشخصيات على سطح المكتب إلى الخرائط التفاعلية.</p>
+<p dir="rtl" lang="ar">أنا مراد عدنان خيون، أعمل على تطوير البرمجيات والتطبيقات متعددة المنصات والأدوات المدعومة بالذكاء الاصطناعي، مع التركيز على الأداء وسهولة الاستخدام وجودة التصميم. كما أساهم في مجتمعات المصادر المفتوحة من خلال البحث التقني والاختبار والتعاون في حل المشكلات.</p>
 
 ## Selected projects
 
